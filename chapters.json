@@ -1,0 +1,82 @@
+[
+  {
+    "file": "README.md",
+    "title": "Fuzzy Logic with Engineering Applications",
+    "part": "Overview"
+  },
+  {
+    "file": "ch01.md",
+    "title": "1. Introduction",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch02.md",
+    "title": "2. Crisp and graded sets",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch03.md",
+    "title": "3. Relations between universes",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch04.md",
+    "title": "4. From measurements to sets and back",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch05.md",
+    "title": "5. Logic and Fuzzy Systems",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch06.md",
+    "title": "6. Historical Methods of Developing Membership Functions",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch07.md",
+    "title": "7. Automated Methods for Fuzzy Systems",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch08.md",
+    "title": "8. Fuzzy Systems Simulation",
+    "part": "Applications and uncertainty"
+  },
+  {
+    "file": "ch09.md",
+    "title": "9. Decisions with graded information",
+    "part": "Applications and uncertainty"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. Graded classification and recognition",
+    "part": "Applications and uncertainty"
+  },
+  {
+    "file": "ch11.md",
+    "title": "11. Feedback with fuzzy rules",
+    "part": "Applications and uncertainty"
+  },
+  {
+    "file": "ch12.md",
+    "title": "12. Additional fuzzy modeling tools",
+    "part": "Applications and uncertainty"
+  },
+  {
+    "file": "ch13.md",
+    "title": "13. Nonadditive measures of uncertainty",
+    "part": "Applications and uncertainty"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable examples",
+    "part": "Companions"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "References and edition",
+    "part": "Companions"
+  }
+]

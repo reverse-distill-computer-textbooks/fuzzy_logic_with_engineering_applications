@@ -1,0 +1,18 @@
+# Chapter index
+
+- [Fuzzy Logic with Engineering Applications](README.md)
+- [1. Introduction](ch01.md)
+- [2. Crisp and graded sets](ch02.md)
+- [3. Relations between universes](ch03.md)
+- [4. From measurements to sets and back](ch04.md)
+- [5. Logic and Fuzzy Systems](ch05.md)
+- [6. Historical Methods of Developing Membership Functions](ch06.md)
+- [7. Automated Methods for Fuzzy Systems](ch07.md)
+- [8. Fuzzy Systems Simulation](ch08.md)
+- [9. Decisions with graded information](ch09.md)
+- [10. Graded classification and recognition](ch10.md)
+- [11. Feedback with fuzzy rules](ch11.md)
+- [12. Additional fuzzy modeling tools](ch12.md)
+- [13. Nonadditive measures of uncertainty](ch13.md)
+- [Runnable examples](examples.md)
+- [References and edition](REFERENCES.md)
